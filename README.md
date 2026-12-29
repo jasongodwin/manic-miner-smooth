@@ -4,11 +4,42 @@ An unofficial patch for the ZX Spectrum game Manic Miner (Software Projects rele
 
 **The game is not included.** You need your own copy of the tape: the Software Projects `.tzx`, 33,299 bytes.
 
-## Use it
+## What you need
 
-    python3 apply.py "your original.tzx" smooth.tzx
+- Your own copy of the tape: Manic Miner, Software Projects release, as a `.tzx` file of 33,299 bytes. Other releases won't work.
+- Python 3, which is free from [python.org](https://www.python.org/downloads/).
+- A ZX Spectrum emulator that opens `.tzx` files, such as [Fuse](https://fuse-emulator.sourceforge.net/).
 
-The script checks that your tape is the right one and never changes it. `manic-miner-smooth.ips` also works in any IPS patching tool.
+## Step by step
+
+1. On this page, click the green **Code** button, then **Download ZIP**. Unzip it.
+2. Copy your tape into the unzipped folder and rename it `original.tzx`.
+3. Open a command window in that folder.
+   - **Mac:** open Terminal, type `cd` and a space, drag the folder onto the window and press Enter.
+   - **Windows:** open the folder, click the address bar, type `cmd` and press Enter.
+4. Type this and press Enter:
+
+   **Mac or Linux**
+
+       python3 apply.py original.tzx smooth.tzx
+
+   **Windows**
+
+       py apply.py original.tzx smooth.tzx
+
+5. When it says `Done: smooth.tzx`, the new tape is in the same folder. Your original is not changed.
+6. Open `smooth.tzx` in your emulator, set to a 48K Spectrum. If it doesn't start by itself, type `LOAD ""`, press Enter and play the tape. On a 48K Spectrum, `J` types `LOAD`.
+
+## If something goes wrong
+
+| Message | What to do |
+|---|---|
+| `This is not the tape the patch was made for` | Your tape is a different release, or has already been patched. Use an unchanged Software Projects `.tzx` of 33,299 bytes. |
+| `That output file already exists` | Choose another name, such as `smooth2.tzx`, or move the old file. |
+| `No such file or directory` | Check that the tape is in the same folder and is called `original.tzx`. Windows may hide the `.tzx` ending. |
+| `python3: command not found`, or `py` is not recognised | Install Python 3, then open a new command window. |
+
+You can also apply `manic-miner-smooth.ips` with any IPS patching tool, but it won't check that you have the right tape.
 
 ## Files
 
