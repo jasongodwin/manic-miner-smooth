@@ -1,6 +1,6 @@
 # Manic Miner, smooth version
 
-An unofficial patch for the ZX Spectrum game Manic Miner (Software Projects release). It draws faster, without tearing, and shows twice as many pictures. The rules and pace of the game are unchanged.
+An unofficial patch for the ZX Spectrum game Manic Miner (Software Projects release). It draws faster, without tearing, at up to double the frame rate, so movement looks smoother. The rules and pace of the game are unchanged.
 
 **The game is not included.** You need your own copy of the tape: the Software Projects `.tzx`, 33,299 bytes.
 
