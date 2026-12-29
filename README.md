@@ -50,3 +50,7 @@ You can also apply `manic-miner-smooth.ips` with any IPS patching tool, but it w
 ## Credit
 
 Manic Miner was written by Matthew Smith and belongs to its rights holders. This project is not connected to them or approved by them.
+
+## Licence
+
+The new work in this repository is under the [MIT licence](LICENSE): use it, change it and share it, including commercially, as long as you keep the notice. The licence does not cover Manic Miner itself, or the short pieces of the changes that are based on its original code. Those still belong to the game's rights holders.
